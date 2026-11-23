@@ -4,9 +4,6 @@
   <b>i larp · i code · i play game(mostly valo)</b>
 </p>
 
-<p align="center">
-  build stuff · break stuff · learn stuffff
-</p>
 
 <p align="center">
   <a href="https://www.anuragdev.dpdns.org">portfolio</a> ·
