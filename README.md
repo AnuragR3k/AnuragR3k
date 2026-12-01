@@ -4,6 +4,8 @@
   <b>i larp · i code · i play game(mostly valo)</b>
 </p>
 
+trying harder every time
+
 <p align="center">
   <a href="https://www.anuragdev.dpdns.org">portfolio</a> ·
   <a href="https://github.com/AnuragR3k">github</a> ·
