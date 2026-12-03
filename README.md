@@ -10,10 +10,6 @@
 
 💻 I'm a full-stack developer passionate about building scalable, user-friendly web applications. I enjoy working across the entire stack — from crafting responsive frontends to designing robust backend services and databases.
 
-🎓 Currently pursuing **[Your Degree]** at **[Your University/College]**.
-
-🛠️ Currently learning **[e.g., System Design / Go / Rust / Cloud Architecture]**.
-
 🎮 When I'm not coding, you'll find me playing Valorant and trying harder every time.
 
 🤝 Open to collaborating on interesting projects, open-source contributions, and entry-level opportunities.
