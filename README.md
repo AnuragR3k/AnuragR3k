@@ -1,9 +1,22 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Anurag</h1>
 
+<p align="center">
+  <b>Full-Stack Developer</b> · <b>CS Student</b> · <b>Valorant Enthusiast</b>
+</p>
+
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+💻 I'm a full-stack developer passionate about building scalable, user-friendly web applications. I enjoy working across the entire stack — from crafting responsive frontends to designing robust backend services and databases.
+
+🎓 Currently pursuing **[Your Degree]** at **[Your University/College]**.
+
+🛠️ Currently learning **[e.g., System Design / Go / Rust / Cloud Architecture]**.
+
+🎮 When I'm not coding, you'll find me playing Valorant and trying harder every time.
+
+🤝 Open to collaborating on interesting projects, open-source contributions, and entry-level opportunities.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
