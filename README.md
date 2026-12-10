@@ -14,8 +14,8 @@ I break web apps, build the APIs behind them, and automate the boring parts of s
 
 | Project | What it does |
 | --- | --- |
+| **[greywatch](https://github.com/AnuragR3k/greywatch)** ⭐ | **My flagship project.** A SIEM platform with a web dashboard for log monitoring and alerts. |
 | [vulnx](https://github.com/AnuragR3k/vulnx) | OSINT and vulnerability intelligence platform built on Shodan and NIST NVD. Published in IJRASET. |
-| [greywatch](https://github.com/AnuragR3k/greywatch) | Lightweight SIEM with a web dashboard for log monitoring and alerts. |
 | [mini-soar-triage](https://github.com/AnuragR3k/mini-soar-triage) | Automated IOC triage using VirusTotal, AbuseIPDB and GreyNoise with weighted scoring. |
 | [bountylens](https://github.com/AnuragR3k/bountylens) | Tooling for bug bounty recon and research. |
 
