@@ -1,28 +1,17 @@
-### Hi, I'm Anurag 👋
+## Hi, I'm Anurag 👋
 
-Security engineer and backend developer based in Pune, India.
-I break web apps, build the APIs behind them, and automate the boring parts of security work.
+I'm a developer based in Pune, India, building AI products, backend systems and security tools. I enjoy turning complex problems into useful software—from tracking how AI talks about brands to investigating security events.
 
----
+### What I'm working on
 
-**Focus**
-- Offensive security: VAPT, web app pentesting, OSINT, CTFs
-- Backend: REST APIs with Java / Spring Boot and Python / FastAPI
-- Security automation: threat intel, SOAR-style triage, SIEM tooling
+- **[Seesby](https://www.seesby.com/)** — a product for tracking how AI assistants mention brands and competitors.
+- **[greywatch](https://github.com/AnuragR3k/greywatch)** — an open-source SIEM for Linux security monitoring, SSH brute-force detection and Suricata event investigation.
+- **[vulnx](https://github.com/AnuragR3k/vulnx)** — a web vulnerability scanner and OSINT toolkit for reconnaissance and security analysis.
+- **[mini-soar-triage](https://github.com/AnuragR3k/mini-soar-triage)** — a Python tool for security triage with threat intelligence enrichment.
+- **[evalharness](https://github.com/AnuragR3k/evalharness)** — an evaluation and observability harness for LLM and voice agents.
 
-**Selected work**
+### Tools I work with
 
-| Project | What it does |
-| --- | --- |
-| **[greywatch](https://github.com/AnuragR3k/greywatch)** ⭐ | **My flagship project.** A SIEM platform with a web dashboard for log monitoring and alerts. |
-| [vulnx](https://github.com/AnuragR3k/vulnx) | OSINT and vulnerability intelligence platform built on Shodan and NIST NVD. Published in IJRASET. |
-| [mini-soar-triage](https://github.com/AnuragR3k/mini-soar-triage) | Automated IOC triage using VirusTotal, AbuseIPDB and GreyNoise with weighted scoring. |
-| [bountylens](https://github.com/AnuragR3k/bountylens) | Tooling for bug bounty recon and research. |
-
-**Stack**
-
-`Python` `Java` `Spring Boot` `FastAPI` `React` `TypeScript` `MySQL` `Docker` `AWS` `GitHub Actions` `Burp Suite` `Nmap`
-
----
+`Python` · `Java` · `FastAPI` · `Spring Boot` · `React` · `TypeScript` · `MySQL` · `Docker` · `AWS` · `GitHub Actions`
 
 [LinkedIn](https://linkedin.com/in/anuragraghatwan) · [Email](mailto:anuragraghatwan8@gmail.com)
